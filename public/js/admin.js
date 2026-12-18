@@ -229,6 +229,58 @@ function scheduleSave(immediate = false) {
 }
 
 async function uploadImageFile(file) {
+  // Prefer direct-to-Cloudinary signed upload when configured (bypasses Vercel's 4.5 MB body limit)
+  try {
+    const sigRes = await fetch('/api/upload/signature', { method: 'POST' });
+    if (sigRes.status === 401) {
+      authState = { checked: true, authenticated: false, username: '' };
+      render();
+      throw new Error('Authentication required.');
+    }
+    if (sigRes.ok) {
+      const sig = await sigRes.json();
+      if (sig.direct) {
+        const cloudForm = new FormData();
+        cloudForm.append('file', file);
+        cloudForm.append('api_key', sig.apiKey);
+        cloudForm.append('timestamp', String(sig.timestamp));
+        cloudForm.append('signature', sig.signature);
+        cloudForm.append('folder', sig.folder);
+
+        const cloudRes = await fetch(`https://api.cloudinary.com/v1_1/${encodeURIComponent(sig.cloudName)}/image/upload`, {
+          method: 'POST',
+          body: cloudForm
+        });
+        const cloudData = await cloudRes.json();
+        if (!cloudRes.ok) {
+          throw new Error(cloudData.error?.message || 'Cloudinary upload failed');
+        }
+
+        const regRes = await fetch('/api/media/register', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            url: cloudData.secure_url,
+            publicId: cloudData.public_id,
+            filename: file.name,
+            width: cloudData.width,
+            height: cloudData.height,
+            bytes: cloudData.bytes,
+            format: cloudData.format
+          })
+        });
+        const regData = await regRes.json();
+        if (!regRes.ok) throw new Error(regData.error || 'Failed to register media asset');
+        await refreshMediaLibrary();
+        return regData.url;
+      }
+    }
+  } catch (err) {
+    if (err.message === 'Authentication required.') throw err;
+    // Fallback to server upload below if signature endpoint isn't direct
+    if (!String(err.message).includes('signature')) throw err;
+  }
+
   const formData = new FormData();
   formData.append('file', file);
   const res = await fetch('/api/upload', { method: 'POST', body: formData });
