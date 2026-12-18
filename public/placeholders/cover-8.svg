@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" fill="#19191b"/>
+  <g stroke="#ffffff" stroke-opacity="0.12" stroke-width="2" fill="none">
+    <line x1="140" y1="220" x2="860" y2="220"/>
+    <line x1="140" y1="780" x2="860" y2="780"/>
+    <circle cx="500" cy="500" r="190"/>
+    <path d="M260 720 Q490 290 740 720"/>
+    <line x1="500" y1="220" x2="500" y2="780" stroke-dasharray="8 8"/>
+  </g>
+</svg>

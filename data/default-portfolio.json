@@ -1,0 +1,340 @@
+{
+  "site": {
+    "ownerName": "Shubhansh Srivastava",
+    "tagline": "Concept Artist | Illustrator",
+    "footerCopyright": "©Shubhansh Srivastava",
+    "showAdminFooterLink": true,
+    "headerMode": "inline",
+    "selectedWorkHeading": "SELECTED WORK",
+    "hero": {
+      "imageUrl": "/placeholders/hero-cover.svg",
+      "imageOpacity": 0.8,
+      "backgroundColor": "#000000"
+    }
+  },
+  "navigation": [
+    { "id": "nav-work", "label": "Work", "path": "/", "type": "route", "visible": true },
+    { "id": "nav-about", "label": "About", "path": "/about", "type": "route", "visible": true }
+  ],
+  "socialLinks": [
+    { "id": "soc-artstation", "name": "ArtStation", "icon": "artstation", "url": "https://www.artstation.com/", "visible": true },
+    { "id": "soc-behance", "name": "Behance", "icon": "behance", "url": "https://www.behance.net/", "visible": true },
+    { "id": "soc-linkedin", "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/", "visible": true },
+    { "id": "soc-instagram", "name": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/", "visible": true },
+    { "id": "soc-x", "name": "X", "icon": "x", "url": "https://x.com/", "visible": true }
+  ],
+  "homeSections": [
+    { "id": "sec-hero", "type": "hero", "title": "Hero Cover", "visible": true },
+    { "id": "sec-selected-work", "type": "selected-work", "title": "Selected Work", "visible": true }
+  ],
+  "collections": [
+    {
+      "id": "col-2025-2026-highlight",
+      "title": "2025-2026 Work Highlight",
+      "slug": "2025-2026-work-highlight",
+      "subtitle": "",
+      "coverImage": "/placeholders/cover-1.svg",
+      "heroImage": "/placeholders/hero-cover.svg",
+      "visible": true,
+      "items": [
+        { "id": "item-101", "kind": "header", "title": "Selected Environment & Keyframe Concepts", "visible": true },
+        {
+          "id": "item-102",
+          "kind": "artwork",
+          "title": "Citadel Horizon",
+          "year": "2025",
+          "medium": "Digital Painting",
+          "caption": "",
+          "description": "Replace with your own artwork in the Admin Panel.",
+          "imageUrl": "/placeholders/hero-cover.svg",
+          "layout": "full",
+          "showDetails": false,
+          "visible": true
+        },
+        {
+          "id": "item-103",
+          "kind": "artwork",
+          "title": "Twilight Spire Study",
+          "year": "2025",
+          "medium": "Concept Art",
+          "caption": "",
+          "description": "",
+          "imageUrl": "/placeholders/cover-1.svg",
+          "layout": "grid",
+          "showDetails": false,
+          "visible": true
+        },
+        {
+          "id": "item-104",
+          "kind": "artwork",
+          "title": "Coastal Sanctuary",
+          "year": "2026",
+          "medium": "Concept Art",
+          "caption": "",
+          "description": "",
+          "imageUrl": "/placeholders/cover-2.svg",
+          "layout": "grid",
+          "showDetails": false,
+          "visible": true
+        },
+        {
+          "id": "item-105",
+          "kind": "artwork",
+          "title": "Monolith Overlook",
+          "year": "2026",
+          "medium": "Environment Concept",
+          "caption": "Placeholder composition — replace via Admin Panel",
+          "description": "",
+          "imageUrl": "/placeholders/cover-6.svg",
+          "layout": "framed",
+          "showDetails": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "col-additional-2025",
+      "title": "Additional Work 2025",
+      "slug": "additional-work-2025",
+      "subtitle": "",
+      "coverImage": "/placeholders/cover-2.svg",
+      "heroImage": "/placeholders/cover-2.svg",
+      "visible": true,
+      "items": [
+        { "id": "item-201", "kind": "header", "title": "Mood & Atmospheric Studies", "visible": true },
+        {
+          "id": "item-202",
+          "kind": "artwork",
+          "title": "Deep Ridge",
+          "year": "2025",
+          "medium": "Digital",
+          "caption": "",
+          "description": "",
+          "imageUrl": "/placeholders/cover-2.svg",
+          "layout": "framed",
+          "showDetails": false,
+          "visible": true
+        },
+        {
+          "id": "item-203",
+          "kind": "artwork",
+          "title": "Skyline Study I",
+          "year": "2025",
+          "medium": "Digital",
+          "caption": "",
+          "description": "",
+          "imageUrl": "/placeholders/cover-4.svg",
+          "layout": "grid",
+          "showDetails": false,
+          "visible": true
+        },
+        {
+          "id": "item-204",
+          "kind": "artwork",
+          "title": "Obsidian Gate",
+          "year": "2025",
+          "medium": "Digital",
+          "caption": "",
+          "description": "",
+          "imageUrl": "/placeholders/cover-3.svg",
+          "layout": "grid",
+          "showDetails": false,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "col-client-concept-1",
+      "title": "Client's Work - Concept Art I",
+      "slug": "clients-work-concept-art-1",
+      "subtitle": "",
+      "coverImage": "/placeholders/cover-3.svg",
+      "heroImage": "/placeholders/cover-3.svg",
+      "visible": true,
+      "items": [
+        { "id": "item-301", "kind": "header", "title": "Client: [Studio / Project Name]", "visible": true },
+        {
+          "id": "item-302",
+          "kind": "artwork",
+          "title": "Production Keyframe I",
+          "year": "2025",
+          "medium": "Concept Art",
+          "caption": "",
+          "description": "",
+          "imageUrl": "/placeholders/cover-3.svg",
+          "layout": "full",
+          "showDetails": false,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "col-client-concept-2",
+      "title": "Client's Work - Concept Art II",
+      "slug": "clients-work-concept-art-2",
+      "subtitle": "",
+      "coverImage": "/placeholders/cover-4.svg",
+      "heroImage": "/placeholders/cover-4.svg",
+      "visible": true,
+      "items": [
+        { "id": "item-401", "kind": "header", "title": "Architectural & Prop Design", "visible": true },
+        {
+          "id": "item-402",
+          "kind": "artwork",
+          "title": "Sector Towers",
+          "year": "2024",
+          "medium": "Concept Art",
+          "caption": "",
+          "description": "",
+          "imageUrl": "/placeholders/cover-4.svg",
+          "layout": "framed",
+          "showDetails": false,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "col-characters",
+      "title": "Characters",
+      "slug": "characters",
+      "subtitle": "",
+      "coverImage": "/placeholders/cover-5.svg",
+      "heroImage": "/placeholders/cover-5.svg",
+      "visible": true,
+      "items": [
+        {
+          "id": "item-501",
+          "kind": "artwork",
+          "title": "Character Exploration I",
+          "year": "2025",
+          "medium": "Character Design",
+          "caption": "",
+          "description": "",
+          "imageUrl": "/placeholders/cover-5.svg",
+          "layout": "framed",
+          "showDetails": false,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "col-personal-concept",
+      "title": "Personal Work - Concept Art",
+      "slug": "personal-work-concept-art",
+      "subtitle": "",
+      "coverImage": "/placeholders/cover-6.svg",
+      "heroImage": "/placeholders/cover-6.svg",
+      "visible": true,
+      "items": [
+        {
+          "id": "item-601",
+          "kind": "artwork",
+          "title": "Verdant Pass",
+          "year": "2025",
+          "medium": "Digital Painting",
+          "caption": "",
+          "description": "",
+          "imageUrl": "/placeholders/cover-6.svg",
+          "layout": "full",
+          "showDetails": false,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "col-client-illustration",
+      "title": "Client's Work - Illustration",
+      "slug": "clients-work-illustration",
+      "subtitle": "",
+      "coverImage": "/placeholders/cover-7.svg",
+      "heroImage": "/placeholders/cover-7.svg",
+      "visible": true,
+      "items": [
+        {
+          "id": "item-701",
+          "kind": "artwork",
+          "title": "Key Art Illustration",
+          "year": "2025",
+          "medium": "Illustration",
+          "caption": "",
+          "description": "",
+          "imageUrl": "/placeholders/cover-7.svg",
+          "layout": "framed",
+          "showDetails": false,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "col-sketchbook",
+      "title": "Sketchbook",
+      "slug": "sketchbook",
+      "subtitle": "",
+      "coverImage": "/placeholders/cover-8.svg",
+      "heroImage": "/placeholders/cover-8.svg",
+      "visible": true,
+      "items": [
+        {
+          "id": "item-801",
+          "kind": "artwork",
+          "title": "Composition Studies",
+          "year": "2025",
+          "medium": "Sketch",
+          "caption": "",
+          "description": "",
+          "imageUrl": "/placeholders/cover-8.svg",
+          "layout": "grid",
+          "showDetails": false,
+          "visible": true
+        },
+        {
+          "id": "item-802",
+          "kind": "artwork",
+          "title": "Value Thumbnails",
+          "year": "2025",
+          "medium": "Sketch",
+          "caption": "",
+          "description": "",
+          "imageUrl": "/placeholders/cover-1.svg",
+          "layout": "grid",
+          "showDetails": false,
+          "visible": true
+        }
+      ]
+    }
+  ],
+  "about": {
+    "pageBackground": "#141020",
+    "cardBackground": "#1a1a1a",
+    "sections": [
+      {
+        "id": "about-artist",
+        "label": "ABOUT THE ARTIST",
+        "type": "paragraphs",
+        "content": "Shubhansh Srivastava is a visual artist working across concept art, illustration, and visual development.\n\n[Replace this placeholder biography with your artist statement, background, clients, and availability in the Admin Panel.]",
+        "visible": true
+      },
+      {
+        "id": "about-softwares",
+        "label": "SOFTWARES",
+        "type": "list",
+        "content": "Photoshop\nBlender\nProcreate\nZBrush",
+        "visible": true
+      },
+      {
+        "id": "about-websites",
+        "label": "WEBSITES",
+        "type": "social-links",
+        "content": "",
+        "visible": true
+      },
+      {
+        "id": "about-contact",
+        "label": "CONTACT",
+        "type": "text",
+        "content": "[contact@shubhanshsrivastava.com — editable in Admin Panel]",
+        "visible": true
+      }
+    ]
+  }
+}
